@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Form } from "react-router-dom";
 import { signInWithPopup } from "firebase/auth";
 import { auth, googleProvider } from "./components/firebase";
-import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import { HashRouter as Router, Routes, Route, Link } from "react-router-dom";
 
 const loginWithGoogle = async () => {
     try {
